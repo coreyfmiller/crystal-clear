@@ -7,6 +7,7 @@ import { Testimonials } from "@/components/testimonials"
 import { ServiceAreas } from "@/components/service-areas"
 import { QuoteForm } from "@/components/quote-form"
 import { SiteFooter } from "@/components/site-footer"
+import { ChatWidget } from './components/chat-widget'
 
 export default function Page() {
   return (
@@ -22,6 +23,7 @@ export default function Page() {
         <QuoteForm />
       </main>
       <SiteFooter />
+      <ChatWidget />
     </div>
   )
 }
