@@ -40,7 +40,7 @@ export function About() {
           </p>
           <p className="mt-4 text-pretty text-lg leading-relaxed text-muted-foreground">
             When you invite us in, you&apos;re working with people who live and work
-            in this community—and who genuinely love the difference a sparkling
+            in this community,and who genuinely love the difference a sparkling
             space makes.
           </p>
 

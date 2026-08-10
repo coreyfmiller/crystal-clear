@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { MapPin, Star, ShieldCheck } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
@@ -13,10 +14,13 @@ export function Hero() {
 
       <div className="mx-auto mt-4 max-w-6xl px-4 sm:px-6">
         <div className="overflow-hidden rounded-2xl border border-border shadow-sm">
-          <img
+          <Image
             src="/images/hero-brand.png"
-            alt="Crystal Clear Cleaning Co. — Sparkling spaces. Peace of mind. Logo shown in a bright, freshly cleaned living room."
+            alt="Crystal Clear Cleaning Co. , Sparkling spaces. Peace of mind. Logo shown in a bright, freshly cleaned living room."
             className="h-auto w-full"
+            width={1728}
+            height={912}
+            priority
           />
         </div>
       </div>
@@ -26,7 +30,7 @@ export function Hero() {
           <p className="max-w-2xl text-pretty text-lg leading-relaxed text-foreground/80">
             Crystal Clear Cleaning Co. brings a meticulous, friendly touch to
             homes and offices across the Kennebecasis Valley. Trusted, insured,
-            and detail-obsessed&mdash;so you can simply relax.
+            and detail-obsessed. You can simply relax.
           </p>
 
           <div className="flex flex-col gap-3 sm:flex-row">

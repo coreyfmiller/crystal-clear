@@ -11,7 +11,7 @@ const services = [
     icon: Building2,
     title: "Commercial & Office",
     description:
-      "Dependable cleaning for offices, clinics, and retail spaces—after hours and around your schedule.",
+      "Dependable cleaning for offices, clinics, and retail spaces,after hours and around your schedule.",
   },
   {
     icon: Sparkles,

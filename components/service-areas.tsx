@@ -41,7 +41,7 @@ export function ServiceAreas() {
         </div>
 
         <p className="mt-8 text-center text-sm text-muted-foreground">
-          Don&apos;t see your town? Reach out—we&apos;re always expanding our routes.
+          Don&apos;t see your town? Reach out,we&apos;re always expanding our routes.
         </p>
       </div>
     </section>

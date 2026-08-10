@@ -14,7 +14,7 @@ const reasons = [
   {
     icon: Clock,
     title: "Reliable & on time",
-    description: "We show up when we say we will—and never cut corners to save minutes.",
+    description: "We show up when we say we will,and never cut corners to save minutes.",
   },
   {
     icon: HeartHandshake,
@@ -38,7 +38,7 @@ export function WhyUs() {
             <p className="mt-4 text-pretty text-lg leading-relaxed text-primary-foreground/75">
               We treat every home and office like our own. That means consistent
               results, honest communication, and a spotless finish you can count
-              on—visit after visit.
+              on,visit after visit.
             </p>
 
             <div className="mt-10 grid grid-cols-3 gap-6">
